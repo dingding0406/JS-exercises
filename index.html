@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <script>
+        function pageLoaded() {
+            alert("Welcome to my page!");
+        }
+        function changeFirstPara() {
+            document.getElementById("para1").style.backgroundColor = "red";
+        }
+        function changeThirdPara() {
+            document.getElementById("para3").style.backgroundColor = "blue";
+        }
+        function secondParaDblClick() {
+            alert("You double clicked the 2nd paragraph!");
+        }
+        function fourthParaEvent() {
+            document.getElementById("para4").style.color = "green";
+        }
+    </script>
+
+</head>
+<body onload="pageLoaded()">
+  <h1>heading</h1>
+    <p id="para1" onmouseenter="changeFirstPara(); changeThirdPara();">
+       paragraph 1 </p>
+    <p id="para2" ondblclick="secondParaDblClick()">
+        paragraph 2 </p>
+    <p id="para3">
+       paragraph 3 </p>
+    <p id="para4" onclick="fourthParaEvent()">
+        paragraph 4 </p>
+
+</body>
+</html>
